@@ -1,20 +1,24 @@
-# Caprock — Scoop bucket
+# Caprock: Scoop bucket
 
-[Scoop](https://scoop.sh) bucket for [**Caprock**](https://github.com/dspv/caprock)
-— mission control for Claude Code (Windows). Website:
-[caprock.dev](https://caprock.dev).
+[**Caprock**](https://github.com/dspv/caprock) is a free, open-source desktop app (a GUI) for macOS, Windows and
+Linux. It runs Claude Code, Codex, OpenCode, Gemini CLI, Cursor and other coding agents side by side, shows which one is
+waiting for you, and searches your past sessions. Website: [caprock.dev](https://caprock.dev).
+
+This [Scoop](https://scoop.sh) bucket installs the browser version on Windows:
 
 ```powershell
 scoop bucket add dspv https://github.com/dspv/scoop-bucket
 scoop install caprock
-caprock up          # opens http://127.0.0.1:4173
+caprock up          # http://localhost:22776
 ```
 
-On macOS or Linux? Use the [Homebrew tap](https://github.com/dspv/homebrew-tap)
-instead (`brew install dspv/tap/caprock`). Everything else — docs, releases,
-issues — is in the main repo, [**dspv/caprock**](https://github.com/dspv/caprock).
+**The desktop app** for Windows (PowerShell):
 
-The `caprock.json` manifest is published here automatically by
-[goreleaser](https://goreleaser.com) when a `v*` tag is cut in
-[dspv/caprock](https://github.com/dspv/caprock). Do not edit it by hand — it is
-generated.
+```powershell
+irm https://caprock.dev/win.ps1 | iex
+```
+
+On macOS or Linux? See [all the ways to install](https://github.com/dspv/caprock/blob/master/docs/install.md).
+Docs, releases and issues are in the main repository, [**dspv/caprock**](https://github.com/dspv/caprock).
+
+The `caprock.json` manifest is updated here by each Caprock release. Do not edit it by hand.
